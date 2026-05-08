@@ -1,0 +1,25 @@
+# ─────────────────────────────────────────────
+# AI NLP Engineering — Module 1 Lab 2
+# Install all dependencies:
+#   pip install -r requirements.txt
+# ─────────────────────────────────────────────
+
+# Core NLP
+nltk==3.8.1
+
+# Numerical computing
+numpy==1.26.4
+
+# Plotting
+matplotlib==3.8.4
+
+# Jupyter environment
+jupyter==1.0.0
+notebook==7.1.2
+ipykernel==6.29.3
+
+# Testing
+pytest==8.1.1
+
+# Utilities
+requests==2.31.0
